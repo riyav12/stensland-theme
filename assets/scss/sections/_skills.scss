@@ -1,0 +1,131 @@
+/* --- SKILLS SECTION --- */
+.skills-section {
+  padding: 100px 0;
+  background-color: #fff;
+}
+
+ 
+.skills-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.skills-title {
+  font-size: 80px;
+  color: #001C31;
+  font-weight: 400;
+  margin-top: 100px;
+  flex: 1 1 30%;
+  width: 183px;
+  height: 105px;
+}
+
+.skills-desc {
+  flex: 1 1 60%;
+  color: #001C31E5;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 160%;
+  margin: 0;
+  width: 827px;
+  height: auto;
+  margin-top: 136px;
+}
+
+/* Logos */
+.skills-logos-wrapper {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.skills-logos {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  animation: scroll-logos 40s linear infinite; 
+}
+
+.skills-logos img {
+  height: 67px;
+  width: auto;
+  opacity: 0.42;
+  filter: grayscale(100%);
+  transition: all 0.3s ease;
+}
+
+.skills-logos img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
+
+/*Scrolling animation */
+@keyframes scroll-logos {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+@media (max-width: 1199px) {
+  .skills-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .skills-title {
+    font-size: 60px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .skills-desc {
+    font-size: 15px;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .skills-logos {
+    gap: 40px;
+    animation: scroll-logos 35s linear infinite; 
+  }
+
+  .skills-logos img {
+    height: 50px;
+  }
+}
+
+ 
+@media (max-width: 600px) {
+  .skills-title {
+    font-size: 36px;
+  }
+
+  .skills-desc {
+    font-size: 14px;
+    width: 95%;
+  }
+
+  .skills-logos {
+    gap: 25px;
+    animation: scroll-logos 30s linear infinite;
+  }
+
+  .skills-logos img {
+    height: 40px;
+  }
+}
